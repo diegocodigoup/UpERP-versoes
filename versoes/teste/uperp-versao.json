@@ -1,18 +1,18 @@
 {
     "formato":  1,
-    "publicadoEm":  "2026-12-02T20:13:06-03:00",
+    "publicadoEm":  "2026-12-08T12:50:33-03:00",
     "pacotes":  {
                     "windows":  {
                                     "versao":  "1.0.1",
-                                    "build":  4,
+                                    "build":  5,
                                     "urls":  [
-                                                 "https://github.com/diegocodigoup/UpERP-versoes/releases/download/v1.0.1-4/UpERP-Windows-v1.0.1-4.zip"
+                                                 "https://github.com/diegocodigoup/UpERP-versoes/releases/download/v1.0.1-5/UpERP-Windows-v1.0.1-5.zip"
                                              ],
-                                    "sha256":  "e19b86221fc396723420ae443763e043493e7274fcfab3f9e7bac21d13640cb5",
-                                    "tamanho":  121779993,
-                                    "versaoBanco":  160,
+                                    "sha256":  "19e4031641a0c9e10aac20460cf691a3afee796757b099e36036aaf96704894b",
+                                    "tamanho":  122184563,
+                                    "versaoBanco":  175,
                                     "obrigatoria":  false,
-                                    "notas":  "Versão de teste 1.0.1+4"
+                                    "notas":  "Versão de teste 1.0.1+5"
                                 },
                     "android":  {
                                     "versao":  "1.0.1",
